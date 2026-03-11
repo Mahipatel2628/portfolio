@@ -103,30 +103,13 @@ document.addEventListener('DOMContentLoaded', () => {
     /* --- Close mobile nav on link click --- */
     const navLinks = document.querySelectorAll('.nav-item .nav-link');
     const navbarCollapse = document.getElementById('navbarResponsive');
-    const bsCollapse = new bootstrap.Collapse(navbarCollapse, { toggle: false });
+    const navbarToggler = document.querySelector('.navbar-toggler');
 
     navLinks.forEach(link => {
         link.addEventListener('click', () => {
-            if (navbarCollapse.classList.contains('show')) {
-                bsCollapse.toggle();
+            if (navbarCollapse.classList.contains('show') && navbarToggler) {
+                navbarToggler.click();
             }
         });
     });
-
-    /* --- Smooth Scrolling (fallback for older browsers if needed) --- */
-    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-        anchor.addEventListener('click', function (e) {
-            e.preventDefault();
-            const targetId = this.getAttribute('href');
-            if (targetId === '#') return;
-
-            const targetElement = document.querySelector(targetId);
-            if (targetElement) {
-                targetElement.scrollIntoView({
-                    behavior: 'smooth'
-                });
-            }
-        });
-    });
-
 });

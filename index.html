@@ -26,7 +26,7 @@
                 aria-label="Toggle navigation">
                 <i class="fa-solid fa-bars text-white fs-3"></i>
             </button>
-            <div class="collapse navbar-collapse rounded-pill" id="navbarResponsive">
+            <div class="collapse navbar-collapse" id="navbarResponsive">
                 <ul class="navbar-nav mx-auto my-2 my-lg-0 align-items-center">
                     <li class="nav-item"><a class="nav-link px-3" href="#home">Home</a></li>
                     <li class="nav-item"><a class="nav-link px-3" href="#about">About</a></li>
@@ -45,7 +45,7 @@
     <!-- Hero Section -->
     <header class="hero d-flex align-items-center" id="home">
         <div class="container position-relative z-index-1">
-            <div class="row align-items-center min-vh-100">
+            <div class="row align-items-center min-vh-100 flex-column-reverse flex-lg-row pt-5 pt-lg-0 mt-3 mt-lg-0">
                 <div class="col-lg-7 text-center text-lg-start fade-up">
                     <p class="text-gradient fw-bold tracking-wide mb-2">HELLO THERE, I'M</p>
                     <h1 class="display-3 fw-bolder text-white mb-3" style="min-height: 1.2em;">
@@ -64,13 +64,13 @@
                                 class="fa-solid fa-arrow-right ms-2 fs-6"></i></a>
                     </div>
                 </div>
-                <div class="col-lg-5 d-none d-lg-block fade-left">
+                <div class="col-lg-5 mb-5 mb-lg-0 fade-left">
                     <div class="hero-image-wrapper position-relative">
                         <!-- Abstract decorative elements for UI/UX vibe instead of a photo placeholder -->
                         <div class="blob-shape blob-1"></div>
                         <div class="blob-shape blob-2"></div>
-                        <div class="image-placeholder rounded-4 glass-border aspect-square d-flex align-items-center justify-content-center overflow-hidden position-relative z-2 hero-glass-card hover-tilt"
-                            style="max-width: 400px; max-height: 400px; margin: 0 auto;">
+                        <div
+                            class="image-placeholder rounded-4 glass-border aspect-square d-flex align-items-center justify-content-center overflow-hidden position-relative z-2 hero-glass-card hover-tilt hero-profile-img">
                             <img src="img/mahi.jpeg" alt="Mahi Patel Profile" class="w-100 h-100"
                                 style="object-fit: cover;">
                             <div class="overlay-gradient z-1"></div>
