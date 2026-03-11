@@ -1,0 +1,793 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mahi Patel | UI/UX Designer Portfolio</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body data-bs-spy="scroll" data-bs-target="#navbar-example" data-bs-offset="100">
+
+    <!-- Navigation -->
+    <nav id="navbar-example" class="navbar navbar-expand-lg navbar-dark fixed-top py-3 transition-all" id="mainNav">
+        <div class="container d-flex justify-content-between align-items-center w-100">
+            <button class="navbar-toggler border-0 shadow-none" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarResponsive" aria-controls="navbarResponsive" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <i class="fa-solid fa-bars text-white fs-3"></i>
+            </button>
+            <div class="collapse navbar-collapse rounded-pill" id="navbarResponsive">
+                <ul class="navbar-nav mx-auto my-2 my-lg-0 align-items-center">
+                    <li class="nav-item"><a class="nav-link px-3" href="#home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link px-3" href="#about">About</a></li>
+                    <li class="nav-item"><a class="nav-link px-3" href="#skills">Skills</a></li>
+                    <li class="nav-item"><a class="nav-link px-3" href="#projects">Projects</a></li>
+                    <li class="nav-item"><a class="nav-link px-3" href="#education">Education</a></li>
+                    <li class="nav-item ms-lg-2 mt-2 mt-lg-0">
+                        <a class="px-4 py-2 btn btn-gradient rounded-pill text-white fw-medium text-decoration-none"
+                            href="#contact">Contact Me</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero d-flex align-items-center" id="home">
+        <div class="container position-relative z-index-1">
+            <div class="row align-items-center min-vh-100">
+                <div class="col-lg-7 text-center text-lg-start fade-up">
+                    <p class="text-gradient fw-bold tracking-wide mb-2">HELLO THERE, I'M</p>
+                    <h1 class="display-3 fw-bolder text-white mb-3" style="min-height: 1.2em;">
+                        <span id="typewriter-name" style="padding-right: 4px;"></span>
+                    </h1>
+                    <h2 class="h4 fw-light text-light mb-4 text-opacity-75" style="min-height: 1.2em;">
+                        <span id="typewriter-title" style="padding-right: 4px;"></span>
+                    </h2>
+                    <p class="lead text-light text-opacity-50 mb-5 pe-lg-5 text-balance">
+                        Transforming complex ideas into intuitive, engaging, and beautiful digital experiences.
+                    </p>
+                    <div class="d-flex flex-column flex-sm-row gap-3 justify-content-center justify-content-lg-start">
+                        <a href="#portfolio" class="btn btn-gradient btn-lg rounded-pill px-5 shadow-lg">View My
+                            Work</a>
+                        <a href="#contact" class="btn btn-outline-light btn-lg rounded-pill px-5">Get in Touch <i
+                                class="fa-solid fa-arrow-right ms-2 fs-6"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-5 d-none d-lg-block fade-left">
+                    <div class="hero-image-wrapper position-relative">
+                        <!-- Abstract decorative elements for UI/UX vibe instead of a photo placeholder -->
+                        <div class="blob-shape blob-1"></div>
+                        <div class="blob-shape blob-2"></div>
+                        <div class="image-placeholder rounded-4 glass-border aspect-square d-flex align-items-center justify-content-center overflow-hidden position-relative z-2 hero-glass-card hover-tilt"
+                            style="max-width: 400px; max-height: 400px; margin: 0 auto;">
+                            <img src="img/mahi.jpeg" alt="Mahi Patel Profile" class="w-100 h-100"
+                                style="object-fit: cover;">
+                            <div class="overlay-gradient z-1"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Background elements -->
+        <div class="bg-grid"></div>
+        <div class="hero-glow"></div>
+    </header>
+
+    <!-- About Section -->
+    <section class="py-6 section-dark" id="about">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-10 text-center fade-up">
+                    <div
+                        class="d-inline-block border border-primary border-opacity-25 rounded-pill px-3 py-1 mb-3 bg-primary bg-opacity-10 text-gradient text-uppercase tracking-widest fw-bold fs-7">
+                        About Me
+                    </div>
+                    <h2 class="display-6 fw-bold text-white mb-4">Designing with <span
+                            class="text-gradient">Purpose</span></h2>
+                    <p class="text-light text-opacity-75 fs-5 mb-4 lh-lg mx-auto">
+                        I am a passionate UI/UX Designer and Frontend Web Developer with a strong interest in creating
+                        modern, user-friendly, and visually appealing digital experiences. I specialize in designing
+                        intuitive interfaces and developing responsive web applications using AngularJS and modern web
+                        technologies.
+                    </p>
+                    <p class="text-light text-opacity-75 mb-4 lh-lg mx-auto">
+                        My goal is to combine creative design thinking with technical development skills to build
+                        websites and applications that are both functional and engaging for users. My portfolio
+                        showcases projects including web interfaces, UI redesigns, AngularJS applications, and creative
+                        digital designs that focus on usability and modern aesthetics.
+                    </p>
+                    <div class="mt-4 pt-2 fade-up" style="transition-delay: 0.2s;">
+                        <a href="mahi_resume.pdf" class="btn btn-gradient btn-lg rounded-pill px-5 shadow-lg fw-bold"
+                            download>
+                            Download Resume <i class="fa-solid fa-download ms-2"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="py-6 section-darker position-relative" id="skills">
+        <div class="container position-relative z-2">
+            <div class="text-center mb-5 fade-up">
+                <div
+                    class="d-inline-block border border-primary border-opacity-25 rounded-pill px-3 py-1 mb-3 bg-primary bg-opacity-10 text-gradient text-uppercase tracking-widest fw-bold fs-7">
+                    My Arsenal
+                </div>
+                <h2 class="display-6 fw-bold text-white mb-3">Professional Skills</h2>
+                <p class="text-light text-opacity-50 col-md-6 mx-auto">The tools and methodologies I use to craft
+                    exceptional user experiences.</p>
+            </div>
+
+            <div class="row g-4 justify-content-center">
+                <!-- Design Tools -->
+                <div class="col-md-6 col-lg-4 fade-up" style="transition-delay: 0.1s;">
+                    <div class="glass-card skill-card h-100 p-4 rounded-4 hover-tilt-subtle">
+                        <div class="skill-icon-wrapper mb-4">
+                            <i class="fa-solid fa-pen-nib fs-2 text-white"></i>
+                        </div>
+                        <h4 class="text-white fw-bold mb-3">Design Tools</h4>
+                        <div class="d-flex flex-wrap gap-2">
+                            <span class="skill-tag">Figma</span>
+                            <span class="skill-tag">Adobe XD</span>
+                            <span class="skill-tag">Photoshop</span>
+                            <span class="skill-tag">Canva</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- UI/UX Skills -->
+                <div class="col-md-6 col-lg-4 fade-up" style="transition-delay: 0.2s;">
+                    <div class="glass-card skill-card h-100 p-4 rounded-4 hover-tilt-subtle">
+                        <div class="skill-icon-wrapper mb-4">
+                            <i class="fa-solid fa-layer-group fs-2 text-white"></i>
+                        </div>
+                        <h4 class="text-white fw-bold mb-3">UI/UX Skills</h4>
+                        <div class="d-flex flex-wrap gap-2">
+                            <span class="skill-tag">Wireframing</span>
+                            <span class="skill-tag">Photo</span>
+                            <span class="skill-tag">Color Theory</span>
+                            <span class="skill-tag">Layout</span>
+                            <span class="skill-tag">Icon Design</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Visual Design -->
+                <div class="col-md-6 col-lg-4 fade-up" style="transition-delay: 0.3s;">
+                    <div class="glass-card skill-card h-100 p-4 rounded-4 hover-tilt-subtle">
+                        <div class="skill-icon-wrapper mb-4">
+                            <i class="fa-solid fa-eye fs-2 text-white"></i>
+                        </div>
+                        <h4 class="text-white fw-bold mb-3">Visual Design</h4>
+                        <div class="d-flex flex-wrap gap-2">
+                            <span class="skill-tag">Typography</span>
+                            <span class="skill-tag">Mobile App Design</span>
+                            <span class="skill-tag">Web Design</span>
+                            <span class="skill-tag">Responsive</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Technical Skills -->
+                <div class="col-md-6 col-lg-4 fade-up" style="transition-delay: 0.4s;">
+                    <div class="glass-card skill-card h-100 p-4 rounded-4 hover-tilt-subtle">
+                        <div class="skill-icon-wrapper mb-4">
+                            <i class="fa-solid fa-code fs-2 text-white"></i>
+                        </div>
+                        <h4 class="text-white fw-bold mb-3">Technical</h4>
+                        <div class="d-flex flex-wrap gap-2">
+                            <span class="skill-tag">HTML & CSS</span>
+                            <span class="skill-tag">JavaScript</span>
+                            <span class="skill-tag">Bootstrap</span>
+                            <span class="skill-tag">AngularJS</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Soft Skills -->
+                <div class="col-md-6 col-lg-4 fade-up" style="transition-delay: 0.5s;">
+                    <div class="glass-card skill-card h-100 p-4 rounded-4 hover-tilt-subtle">
+                        <div class="skill-icon-wrapper mb-4">
+                            <i class="fa-solid fa-users fs-2 text-white"></i>
+                        </div>
+                        <h4 class="text-white fw-bold mb-3">Soft Skills</h4>
+                        <div class="d-flex flex-wrap gap-2">
+                            <span class="skill-tag">Creativity</span>
+                            <span class="skill-tag">Communication</span>
+                            <span class="skill-tag">Problem Solving</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Decorative bg -->
+        <div class="position-absolute top-50 start-0 translate-middle-y bg-gradient-glow"
+            style="width: 300px; height: 300px; filter: blur(100px); opacity: 0.2; border-radius: 50%;"></div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section class="py-6 section-dark" id="projects">
+        <div class="container">
+            <div class="text-center mb-5 fade-up">
+                <div
+                    class="d-inline-block border border-primary border-opacity-25 rounded-pill px-3 py-1 mb-3 bg-primary bg-opacity-10 text-gradient text-uppercase tracking-widest fw-bold fs-7">
+                    Selected Works
+                </div>
+                <h2 class="display-6 fw-bold text-white mb-3">My projects</h2>
+                <p class="text-light text-opacity-50 col-md-6 mx-auto">A selection of my recent design projects across
+                    web and mobile platforms.</p>
+            </div>
+
+            <div class="row g-4">
+                <!-- Project 1 -->
+                <div class="col-lg-4 col-md-6 fade-up" style="transition-delay: 0.1s;">
+                    <div class="project-card rounded-4 overflow-hidden position-relative group">
+                        <div class="project-img-wrapper">
+                            <img src="PROJECT(IMG)/project1.jpeg" alt="Food Ordering Website"
+                                style="width: 100%; height: 100%; object-fit: contain; background-color: var(--bg-darker);">
+                        </div>
+                        <div class="project-content p-4 glass-panel position-absolute bottom-0 w-100 transition-all">
+                            <span class="badge bg-white text-dark mb-2">Web Design</span>
+                            <h4 class="text-white fw-bold mb-2">Food Ordering Website</h4>
+                            <p class="text-light text-opacity-75 small mb-0 project-desc">
+                                Designed a user-friendly food ordering website with intuitive navigation and a smooth
+                                checkout flow. Created wireframes, high-fidelity UI screens, and interactive prototypes.
+                            </p>
+                            <a href="javascript:void(0)" data-bs-toggle="modal" data-bs-target="#projectModal1"
+                                class="btn btn-sm btn-outline-light rounded-pill mt-3 project-link opacity-0">View
+                                Details <i class="fa-solid fa-arrow-right ms-1"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="col-lg-4 col-md-6 fade-up" style="transition-delay: 0.2s;">
+                    <div class="project-card rounded-4 overflow-hidden position-relative group">
+                        <div class="project-img-wrapper">
+                            <img src="PROJECT(IMG)/project2.jpeg" alt="Online Payment Website"
+                                style="width: 100%; height: 100%; object-fit: contain; background-color: var(--bg-darker);">
+                        </div>
+                        <div class="project-content p-4 glass-panel position-absolute bottom-0 w-100 transition-all">
+                            <span class="badge bg-white text-dark mb-2">Web Design</span>
+                            <h4 class="text-white fw-bold mb-2">Online Payment Website</h4>
+                            <p class="text-light text-opacity-75 small mb-0 project-desc">
+                                Designed a clean and secure payment website focused on fast transactions and user trust.
+                                Developed responsive UI layouts, user flows, and clickable prototypes.
+                            </p>
+                            <a href="javascript:void(0)" data-bs-toggle="modal" data-bs-target="#projectModal2"
+                                class="btn btn-sm btn-outline-light rounded-pill mt-3 project-link opacity-0">View
+                                Details <i class="fa-solid fa-arrow-right ms-1"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="col-lg-4 col-md-6 fade-up" style="transition-delay: 0.3s;">
+                    <div class="project-card rounded-4 overflow-hidden position-relative group">
+                        <div class="project-img-wrapper">
+                            <img src="PROJECT(IMG)/project3.jpeg" alt="Mobile App UI"
+                                style="width: 100%; height: 100%; object-fit: contain; background-color: var(--bg-darker);">
+                        </div>
+                        <div class="project-content p-4 glass-panel position-absolute bottom-0 w-100 transition-all">
+                            <span class="badge bg-white text-dark mb-2">App Design</span>
+                            <h4 class="text-white fw-bold mb-2">Mobile App UI</h4>
+                            <p class="text-light text-opacity-75 small mb-0 project-desc">
+                                Designed a modern mobile app interface with consistent design system and smooth user
+                                interactions. Created onboarding, login, and core screens.
+                            </p>
+                            <a href="javascript:void(0)" data-bs-toggle="modal" data-bs-target="#projectModal3"
+                                class="btn btn-sm btn-outline-light rounded-pill mt-3 project-link opacity-0">View
+                                Details <i class="fa-solid fa-arrow-right ms-1"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 4 -->
+                <div class="col-lg-4 col-md-6 fade-up" style="transition-delay: 0.4s;">
+                    <div class="project-card rounded-4 overflow-hidden position-relative group">
+                        <div class="project-img-wrapper">
+                            <img src="PROJECT(IMG)/project4.jpeg" alt="UX/UI Redesign"
+                                style="width: 100%; height: 100%; object-fit: contain; background-color: var(--bg-darker);">
+                        </div>
+                        <div class="project-content p-4 glass-panel position-absolute bottom-0 w-100 transition-all">
+                            <span class="badge bg-white text-dark mb-2">UX Redesign</span>
+                            <h4 class="text-white fw-bold mb-2">Platform Redesign</h4>
+                            <p class="text-light text-opacity-75 small mb-0 project-desc">
+                                Improved accessibility and usability for an existing digital platform by streamlining
+                                navigation and updating the visual hierarchy.
+                            </p>
+                            <a href="javascript:void(0)" data-bs-toggle="modal" data-bs-target="#projectModal4"
+                                class="btn btn-sm btn-outline-light rounded-pill mt-3 project-link opacity-0">View
+                                Details <i class="fa-solid fa-arrow-right ms-1"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 5 -->
+                <div class="col-lg-4 col-md-6 fade-up" style="transition-delay: 0.5s;">
+                    <div class="project-card rounded-4 overflow-hidden position-relative group">
+                        <div class="project-img-wrapper">
+                            <img src="PROJECT(IMG)/project5.jpeg" alt="Dashboard Design"
+                                style="width: 100%; height: 100%; object-fit: contain; background-color: var(--bg-darker);">
+                        </div>
+                        <div class="project-content p-4 glass-panel position-absolute bottom-0 w-100 transition-all">
+                            <span class="badge bg-white text-dark mb-2">Dashboard</span>
+                            <h4 class="text-white fw-bold mb-2">Analytics Dashboard</h4>
+                            <p class="text-light text-opacity-75 small mb-0 project-desc">
+                                Created a comprehensive analytics dashboard featuring interactive data visualizations
+                                and customizable widgets for tracking key metrics.
+                            </p>
+                            <a href="javascript:void(0)" data-bs-toggle="modal" data-bs-target="#projectModal5"
+                                class="btn btn-sm btn-outline-light rounded-pill mt-3 project-link opacity-0">View
+                                Details <i class="fa-solid fa-arrow-right ms-1"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Project 6 -->
+                <div class="col-lg-4 col-md-6 fade-up" style="transition-delay: 0.6s;">
+                    <div class="project-card rounded-4 overflow-hidden position-relative group">
+                        <div class="project-img-wrapper">
+                            <img src="PROJECT(IMG)/project6.jpeg" alt="E-Commerce Interface"
+                                style="width: 100%; height: 100%; object-fit: contain; background-color: var(--bg-darker);">
+                        </div>
+                        <div class="project-content p-4 glass-panel position-absolute bottom-0 w-100 transition-all">
+                            <span class="badge bg-white text-dark mb-2">UI Design</span>
+                            <h4 class="text-white fw-bold mb-2">E-Commerce Interface</h4>
+                            <p class="text-light text-opacity-75 small mb-0 project-desc">
+                                Re-imagined an e-commerce shopping experience with a clean user interface, product
+                                filtering, and a simplified checkout process to boost conversions.
+                            </p>
+                            <a href="javascript:void(0)" data-bs-toggle="modal" data-bs-target="#projectModal6"
+                                class="btn btn-sm btn-outline-light rounded-pill mt-3 project-link opacity-0">View
+                                Details <i class="fa-solid fa-arrow-right ms-1"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section class="py-6 section-darker" id="education">
+        <div class="container">
+            <div class="text-center mb-5 fade-up">
+                <div
+                    class="d-inline-block border border-primary border-opacity-25 rounded-pill px-3 py-1 mb-3 bg-primary bg-opacity-10 text-gradient text-uppercase tracking-widest fw-bold fs-7">
+                    Academic Journey
+                </div>
+                <h2 class="display-6 fw-bold text-white mb-3">Education</h2>
+            </div>
+
+            <div class="row justify-content-center">
+                <div class="col-lg-10">
+                    <div class="timeline position-relative">
+                        <!-- Timeline Line -->
+                        <div class="timeline-line position-absolute top-0 bottom-0 ms-md-auto me-md-auto start-0 start-md-50 translate-middle-x"
+                            style="width: 2px; background: rgba(255,255,255,0.1);"></div>
+
+                        <!-- Item 1 -->
+                        <div class="row timeline-item align-items-center mb-5 fade-up">
+                            <div class="col-md-5 text-md-end mb-3 mb-md-0 pe-md-4">
+                                <div class="text-gradient fw-bold fs-5">2025 - Present</div>
+                            </div>
+                            <div class="col-md-2 text-center position-relative d-none d-md-block">
+                                <div class="timeline-dot bg-gradient-primary rounded-circle mx-auto z-1 position-relative"
+                                    style="width: 20px; height: 20px; border: 4px solid var(--bs-gray-900);"></div>
+                            </div>
+                            <div class="col-md-5 ps-md-4">
+                                <div class="glass-card p-4 rounded-4">
+                                    <h5 class="text-white fw-bold mb-1">Master Of Science In IT</h5>
+                                    <h6 class="text-light text-opacity-75 mb-2">JG university</h6>
+                                    <div
+                                        class="d-flex justify-content-between align-items-center small text-light text-opacity-50">
+                                        <span>Ahmedabad, Gujarat</span>
+                                        <span
+                                            class="badge bg-primary bg-opacity-25 text-primary border border-primary border-opacity-50">Completing
+                                            2027</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Item 2 -->
+                        <div class="row timeline-item align-items-center mb-5 fade-up" style="transition-delay: 0.1s;">
+                            <div class="col-md-5 text-md-end mb-3 mb-md-0 pe-md-4 order-md-1 order-3">
+                                <div class="glass-card p-4 rounded-4 text-md-end text-start">
+                                    <h5 class="text-white fw-bold mb-1">Bachelor Of Computer Application</h5>
+                                    <h6 class="text-light text-opacity-75 mb-2">Silver Oak University</h6>
+                                    <div
+                                        class="d-flex justify-content-md-end justify-content-between align-items-center gap-3 small text-light text-opacity-50">
+                                        <span
+                                            class="badge bg-success bg-opacity-25 text-success border border-success border-opacity-50">CGPA
+                                            - 7.44</span>
+                                        <span>Ahmedabad, Gujarat</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-2 text-center position-relative d-none d-md-block order-2">
+                                <div class="timeline-dot bg-light text-opacity-50 rounded-circle mx-auto z-1 position-relative"
+                                    style="width: 20px; height: 20px; background: rgba(255,255,255,0.5); border: 4px solid var(--bs-gray-900);">
+                                </div>
+                            </div>
+                            <div class="col-md-5 ps-md-4 order-md-3 order-1 mb-3 mb-md-0">
+                                <div class="text-white text-opacity-50 fw-bold fs-5">2022 - 2025</div>
+                            </div>
+                        </div>
+
+                        <!-- Item 3 -->
+                        <div class="row timeline-item align-items-center mb-5 fade-up" style="transition-delay: 0.2s;">
+                            <div class="col-md-5 text-md-end mb-3 mb-md-0 pe-md-4">
+                                <div class="text-white text-opacity-50 fw-bold fs-5">2020</div>
+                            </div>
+                            <div class="col-md-2 text-center position-relative d-none d-md-block">
+                                <div class="timeline-dot bg-light rounded-circle mx-auto z-1 position-relative"
+                                    style="width: 20px; height: 20px; background: rgba(255,255,255,0.5); border: 4px solid var(--bs-gray-900);">
+                                </div>
+                            </div>
+                            <div class="col-md-5 ps-md-4">
+                                <div class="glass-card p-4 rounded-4">
+                                    <h5 class="text-white fw-bold mb-1">XII Grade</h5>
+                                    <h6 class="text-light text-opacity-75 mb-2">Ved International High School</h6>
+                                    <div
+                                        class="d-flex justify-content-between align-items-center small text-light text-opacity-50">
+                                        <span>Ahmedabad, Gujarat</span>
+                                        <span class="text-white">69%</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Item 4 -->
+                        <div class="row timeline-item align-items-center fade-up" style="transition-delay: 0.3s;">
+                            <div class="col-md-5 text-md-end mb-3 mb-md-0 pe-md-4 order-md-1 order-3">
+                                <div class="glass-card p-4 rounded-4 text-md-end text-start">
+                                    <h5 class="text-white fw-bold mb-1">X Grade</h5>
+                                    <h6 class="text-light text-opacity-75 mb-2">Ghyandagirls High School</h6>
+                                    <div
+                                        class="d-flex justify-content-md-end justify-content-between align-items-center gap-3 small text-light text-opacity-50">
+                                        <span class="text-white">58%</span>
+                                        <span>Ahmedabad, Gujarat</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-2 text-center position-relative d-none d-md-block order-2">
+                                <div class="timeline-dot bg-light text-opacity-50 rounded-circle mx-auto z-1 position-relative"
+                                    style="width: 20px; height: 20px; background: rgba(255,255,255,0.5); border: 4px solid var(--bs-gray-900);">
+                                </div>
+                            </div>
+                            <div class="col-md-5 ps-md-4 order-md-3 order-1 mb-3 mb-md-0">
+                                <div class="text-white text-opacity-50 fw-bold fs-5">2019</div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & Footer Section -->
+    <footer class="py-6 section-dark position-relative border-top border-white border-opacity-10" id="contact"
+        style="padding-bottom: 2rem !important;">
+        <!-- Decor -->
+        <div class="position-absolute bottom-0 end-0 bg-gradient-glow"
+            style="width: 400px; height: 400px; filter: blur(120px); opacity: 0.15; border-radius: 50%;"></div>
+
+        <div class="container position-relative z-2">
+            <!-- Section Header -->
+            <div class="text-center mb-5 fade-up">
+                <div
+                    class="d-inline-block border border-primary border-opacity-25 rounded-pill px-3 py-1 mb-3 bg-primary bg-opacity-10 text-gradient text-uppercase tracking-widest fw-bold fs-7">
+                    Get In Touch
+                </div>
+                <h2 class="display-6 fw-bold text-white mb-3">Contact Me</h2>
+            </div>
+
+            <div class="row g-5 align-items-center mb-5">
+                <div class="col-lg-6 fade-right">
+                    <h2 class="display-6 fw-bold text-white mb-3">Let's work <span
+                            class="text-gradient">together.</span></h2>
+                    <p class="text-light text-opacity-50 fs-5 mb-5 pe-lg-5">
+                        I'm currently available to take on new projects, so feel free to send me a message about
+                        anything that you want me to help you with.
+                    </p>
+
+                    <div class="d-flex flex-column gap-4">
+                        <a href="mailto:mahipatel2628@gmail.com"
+                            class="d-flex align-items-center gap-4 text-decoration-none group contact-link-hover">
+                            <div class="icon-circle bg-white bg-opacity-10 rounded-circle d-flex align-items-center justify-content-center transition-all group-hover-bg"
+                                style="width: 45px; height: 45px;">
+                                <i class="fa-solid fa-envelope fs-5 text-white group-hover-text"></i>
+                            </div>
+                            <div>
+                                <small
+                                    class="text-light text-opacity-50 text-uppercase tracking-widest d-block mb-1">Email
+                                    Me</small>
+                                <h5 class="text-white fw-medium mb-0 m-0">mahipatel2628@gmail.com</h5>
+                            </div>
+                        </a>
+
+                        <div class="d-flex align-items-center gap-4 group contact-link-hover">
+                            <div class="icon-circle bg-white bg-opacity-10 rounded-circle d-flex align-items-center justify-content-center transition-all group-hover-bg"
+                                style="width: 45px; height: 45px;">
+                                <i class="fa-solid fa-phone fs-5 text-white group-hover-text"></i>
+                            </div>
+                            <div>
+                                <small
+                                    class="text-light text-opacity-50 text-uppercase tracking-widest d-block mb-1">Call
+                                    Me</small>
+                                <h5 class="text-white fw-medium mb-0 m-0">+91-6351-985-104</h5>
+                            </div>
+                        </div>
+
+                        <div class="d-flex align-items-center gap-4 group">
+                            <div class="icon-circle bg-white bg-opacity-10 rounded-circle d-flex align-items-center justify-content-center"
+                                style="width: 45px; height: 45px;">
+                                <i class="fa-solid fa-location-dot fs-5 text-white"></i>
+                            </div>
+                            <div>
+                                <small
+                                    class="text-light text-opacity-50 text-uppercase tracking-widest d-block mb-1">Location</small>
+                                <h5 class="text-white fw-medium mb-0 m-0">Ahmedabad, India</h5>
+                            </div>
+                        </div>
+
+                        <a href="https://www.linkedin.com/in/mahi-patel-8882a0310?utm_source=share_via&utm_content=profile&utm_medium=member_ios"
+                            target="_blank"
+                            class="d-flex align-items-center gap-4 text-decoration-none group contact-link-hover">
+                            <div class="icon-circle bg-white bg-opacity-10 rounded-circle d-flex align-items-center justify-content-center transition-all group-hover-bg"
+                                style="width: 45px; height: 45px;">
+                                <i class="fa-brands fa-linkedin-in fs-5 text-white group-hover-text"></i>
+                            </div>
+                            <div>
+                                <small
+                                    class="text-light text-opacity-50 text-uppercase tracking-widest d-block mb-1">LinkedIn</small>
+                                <h5 class="text-white fw-medium mb-0 m-0">Mahi Patel</h5>
+                            </div>
+                        </a>
+
+                        <a href="https://github.com/Mahipatel2628" target="_blank"
+                            class="d-flex align-items-center gap-4 text-decoration-none group contact-link-hover">
+                            <div class="icon-circle bg-white bg-opacity-10 rounded-circle d-flex align-items-center justify-content-center transition-all group-hover-bg"
+                                style="width: 45px; height: 45px;">
+                                <i class="fa-brands fa-github fs-5 text-white group-hover-text"></i>
+                            </div>
+                            <div>
+                                <small
+                                    class="text-light text-opacity-50 text-uppercase tracking-widest d-block mb-1">GitHub</small>
+                                <h5 class="text-white fw-medium mb-0 m-0">Mahipatel2628</h5>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="col-lg-6 fade-left">
+                    <div class="glass-card p-4 p-md-5 rounded-4">
+                        <h4 class="text-white fw-bold mb-4">Send me a message</h4>
+                        <form action="https://api.web3forms.com/submit" method="POST" class="d-flex flex-column gap-3">
+                            <!-- W3Forms Access Key -->
+                            <input type="hidden" name="access_key" value="8611bd0b-a736-4c1d-9ecd-66782a45ce29">
+
+                            <div class="form-floating">
+                                <input type="text" name="name"
+                                    class="form-control bg-white bg-opacity-10 border-0 text-white shadow-none rounded-3"
+                                    id="floatingName" placeholder="Name" required>
+                                <label for="floatingName" class="text-light text-opacity-50">Your Name</label>
+                            </div>
+                            <div class="form-floating">
+                                <input type="email" name="email"
+                                    class="form-control bg-white bg-opacity-10 border-0 text-white shadow-none rounded-3"
+                                    id="floatingEmail" placeholder="Email" required>
+                                <label for="floatingEmail" class="text-light text-opacity-50">Email Address</label>
+                            </div>
+                            <div class="form-floating">
+                                <textarea name="message"
+                                    class="form-control bg-white bg-opacity-10 border-0 text-white shadow-none rounded-3 h-100"
+                                    placeholder="Leave a message here" id="floatingTextarea" style="min-height: 150px"
+                                    required></textarea>
+                                <label for="floatingTextarea" class="text-light text-opacity-50">Project Details</label>
+                            </div>
+                            <button
+                                class="btn btn-gradient btn-lg rounded-pill mt-2 fw-bold text-white shadow-lg w-100 text-uppercase tracking-wide"
+                                type="submit">Send Message <i class="fa-solid fa-paper-plane ms-2"></i></button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+
+            <div class="pt-4 border-top border-white border-opacity-10 text-center">
+                <p class="text-light text-opacity-50 mb-0 small">&copy; <span id="year"></span> Mahi Patel. All rights
+                    reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Project Modals -->
+    <!-- Modal 1 -->
+    <div class="modal fade" id="projectModal1" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+            <div class="modal-content text-white"
+                style="background-color: var(--bg-darker); border: 1px solid rgba(255,255,255,0.1); border-radius: 1rem;">
+                <div class="modal-header border-bottom border-white border-opacity-10">
+                    <h5 class="modal-title fw-bold">Food Ordering Website</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"
+                        aria-label="Close"></button>
+                </div>
+                <div class="modal-body p-4">
+                    <img src="PROJECT(IMG)/project1.jpeg" class="img-fluid rounded-4 mb-4 w-100"
+                        style="max-height: 400px; object-fit: contain; background-color: var(--bg-dark);"
+                        alt="Food Ordering Website">
+                    <span class="badge bg-white text-dark mb-3">Web Design</span>
+                    <p class="text-light text-opacity-75 lh-lg mb-4">
+                        Designed a user-friendly food ordering website with intuitive navigation and a smooth
+                        checkout flow. Created wireframes, high-fidelity UI screens, and interactive prototypes.
+                    </p>
+                    <a href="https://www.figma.com/design/gODyCtpo2OKj5vrdAXbr4P/projects?node-id=1353-3300&t=nmjxMSDETyvAU2PQ-1"
+                        target="_blank" class="btn btn-gradient rounded-pill px-4 fw-bold shadow-lg">
+                        View on Figma <i class="fa-brands fa-figma ms-2"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal 2 -->
+    <div class="modal fade" id="projectModal2" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+            <div class="modal-content text-white"
+                style="background-color: var(--bg-darker); border: 1px solid rgba(255,255,255,0.1); border-radius: 1rem;">
+                <div class="modal-header border-bottom border-white border-opacity-10">
+                    <h5 class="modal-title fw-bold">Online Payment Website</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"
+                        aria-label="Close"></button>
+                </div>
+                <div class="modal-body p-4">
+                    <img src="PROJECT(IMG)/project2.jpeg" class="img-fluid rounded-4 mb-4 w-100"
+                        style="max-height: 400px; object-fit: contain; background-color: var(--bg-dark);"
+                        alt="Online Payment Website">
+                    <span class="badge bg-white text-dark mb-3">Web Design</span>
+                    <p class="text-light text-opacity-75 lh-lg mb-4">
+                        Designed a clean and secure payment website focused on fast transactions and user trust.
+                        Developed responsive UI layouts, user flows, and clickable prototypes.
+                    </p>
+                    <a href="https://www.figma.com/design/gODyCtpo2OKj5vrdAXbr4P/projects?node-id=0-1&t=nmjxMSDETyvAU2PQ-1"
+                        target="_blank" class="btn btn-gradient rounded-pill px-4 fw-bold shadow-lg">
+                        View on Figma <i class="fa-brands fa-figma ms-2"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal 3 -->
+    <div class="modal fade" id="projectModal3" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+            <div class="modal-content text-white"
+                style="background-color: var(--bg-darker); border: 1px solid rgba(255,255,255,0.1); border-radius: 1rem;">
+                <div class="modal-header border-bottom border-white border-opacity-10">
+                    <h5 class="modal-title fw-bold">Mobile App UI</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"
+                        aria-label="Close"></button>
+                </div>
+                <div class="modal-body p-4">
+                    <img src="PROJECT(IMG)/project3.jpeg" class="img-fluid rounded-4 mb-4 w-100"
+                        style="max-height: 400px; object-fit: contain; background-color: var(--bg-dark);"
+                        alt="Mobile App UI">
+                    <span class="badge bg-white text-dark mb-3">App Design</span>
+                    <p class="text-light text-opacity-75 lh-lg mb-4">
+                        Designed a modern mobile app interface with consistent design system and smooth user
+                        interactions. Created onboarding, login, and core screens.
+                    </p>
+                    <a href="https://www.figma.com/design/gODyCtpo2OKj5vrdAXbr4P/projects?node-id=1005-2&t=nmjxMSDETyvAU2PQ-1"
+                        target="_blank" class="btn btn-gradient rounded-pill px-4 fw-bold shadow-lg">
+                        View on Figma <i class="fa-brands fa-figma ms-2"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal 4 -->
+    <div class="modal fade" id="projectModal4" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+            <div class="modal-content text-white"
+                style="background-color: var(--bg-darker); border: 1px solid rgba(255,255,255,0.1); border-radius: 1rem;">
+                <div class="modal-header border-bottom border-white border-opacity-10">
+                    <h5 class="modal-title fw-bold">Platform Redesign</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"
+                        aria-label="Close"></button>
+                </div>
+                <div class="modal-body p-4">
+                    <img src="PROJECT(IMG)/project4.jpeg" class="img-fluid rounded-4 mb-4 w-100"
+                        style="max-height: 400px; object-fit: contain; background-color: var(--bg-dark);"
+                        alt="Platform Redesign">
+                    <span class="badge bg-white text-dark mb-3">UX Redesign</span>
+                    <p class="text-light text-opacity-75 lh-lg mb-4">
+                        Improved accessibility and usability for an existing digital platform by streamlining
+                        navigation and updating the visual hierarchy.
+                    </p>
+                    <a href="https://www.figma.com/design/t96whxGsSv9mXVUkTn9UCq/SKY-Cab?node-id=0-1&t=nmjxMSDETyvAU2PQ-1"
+                        target="_blank" class="btn btn-gradient rounded-pill px-4 fw-bold shadow-lg">
+                        View on Figma <i class="fa-brands fa-figma ms-2"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal 5 -->
+    <div class="modal fade" id="projectModal5" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+            <div class="modal-content text-white"
+                style="background-color: var(--bg-darker); border: 1px solid rgba(255,255,255,0.1); border-radius: 1rem;">
+                <div class="modal-header border-bottom border-white border-opacity-10">
+                    <h5 class="modal-title fw-bold">Analytics Dashboard</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"
+                        aria-label="Close"></button>
+                </div>
+                <div class="modal-body p-4">
+                    <img src="PROJECT(IMG)/project5.jpeg" class="img-fluid rounded-4 mb-4 w-100"
+                        style="max-height: 400px; object-fit: contain; background-color: var(--bg-dark);"
+                        alt="Analytics Dashboard">
+                    <span class="badge bg-white text-dark mb-3">Dashboard</span>
+                    <p class="text-light text-opacity-75 lh-lg mb-4">
+                        Created a comprehensive analytics dashboard featuring interactive data visualizations
+                        and customizable widgets for tracking key metrics.
+                    </p>
+                    <a href="https://www.figma.com/design/xBko3OGrPOYHE4eBF1Oc81/UI-UX-TASK?node-id=0-1&t=nmjxMSDETyvAU2PQ-1"
+                        target="_blank" class="btn btn-gradient rounded-pill px-4 fw-bold shadow-lg">
+                        View on Figma <i class="fa-brands fa-figma ms-2"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal 6 -->
+    <div class="modal fade" id="projectModal6" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+            <div class="modal-content text-white"
+                style="background-color: var(--bg-darker); border: 1px solid rgba(255,255,255,0.1); border-radius: 1rem;">
+                <div class="modal-header border-bottom border-white border-opacity-10">
+                    <h5 class="modal-title fw-bold">E-Commerce Interface</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"
+                        aria-label="Close"></button>
+                </div>
+                <div class="modal-body p-4">
+                    <img src="PROJECT(IMG)/project6.jpeg" class="img-fluid rounded-4 mb-4 w-100"
+                        style="max-height: 400px; object-fit: contain; background-color: var(--bg-dark);"
+                        alt="E-Commerce Interface">
+                    <span class="badge bg-white text-dark mb-3">UI Design</span>
+                    <p class="text-light text-opacity-75 lh-lg mb-4">
+                        Re-imagined an e-commerce shopping experience with a clean user interface, product
+                        filtering, and a simplified checkout process to boost conversions.
+                    </p>
+                    <a href="https://www.figma.com/design/xBko3OGrPOYHE4eBF1Oc81/UI-UX-TASK?node-id=140-2&t=nmjxMSDETyvAU2PQ-1"
+                        target="_blank" class="btn btn-gradient rounded-pill px-4 fw-bold shadow-lg">
+                        View on Figma <i class="fa-brands fa-figma ms-2"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bootstrap Bundle with Popper -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+
+</html>
